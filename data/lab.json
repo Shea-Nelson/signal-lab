@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:53:00-05:00",
+  "generated_at": "2026-12-04T11:51:52-05:00",
   "experiment_start": "2026-11-18T08:12:35-05:00",
   "game_weeks": [
     {
@@ -719,6 +719,16 @@
             "ApeWisdom all-stocks page 1, 2026-12-03 ~11:52 ET: NVDA 624 (455 24h ago), SPY 268, QQQ 172, MSTR 119 (21), MU 112 (132), CRM 88 (4), LAES 83 (16), SNOW 68 (5), AMD 66 (68)"
           ],
           "source": "Reddit chatter via ApeWisdom mention counts (r/wallstreetbets, r/stocks, r/investing and other stock subs)"
+        },
+        {
+          "id": "d62333733c50f81b",
+          "time": "2026-12-04T11:51:45-05:00",
+          "action": "hold",
+          "reason": "ApeWisdom: NVDA #1 (858 mentions vs 611 24h ago), AMD up to #5 (110 vs 64), MU #7 (88 vs 111, still top 15 and not halved). All three holdings stay; no sell trigger.",
+          "evidence": [
+            "ApeWisdom all-stocks page 1 at 2026-12-04 11:50 ET: 1 NVDA 858/611, 2 SPY 283/267, 3 QQQ 171/170, 4 SNDK 125/43, 5 AMD 110/64, 6 MSTR 103/118, 7 MU 88/111"
+          ],
+          "source": "Reddit chatter via ApeWisdom mention counts (r/wallstreetbets, r/stocks, r/investing and other stock subs)"
         }
       ],
       "history": [
@@ -1033,19 +1043,26 @@
           "decisions": [
             "HOLD: Fully invested in MU, AMD, NVDA; NVDA still #1 with mentions up about 37%, MU #5 and AMD #9 still top 10, so no sell rule hit."
           ]
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 89.793315,
+          "decisions": [
+            "HOLD: ApeWisdom: NVDA #1 (858 mentions vs 611 24h ago), AMD up to #5 (110 vs 64), MU #7 (88 vs 111, still top 15 and not halved). All three holdings stay; no sell trigger."
+          ]
         }
       ],
       "stats": {
-        "current_value": 96.365699,
-        "return_pct": -3.634,
+        "current_value": 89.793315,
+        "return_pct": -10.207,
         "trades": 7,
         "closed_sells": 2,
         "wins": 1,
         "win_rate": 50.0,
         "realized_pnl": -1.408833,
         "max_drawdown_pct": -23.297,
-        "snapshots": 45,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 46,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -1058,16 +1075,16 @@
       "rules_md": "# X only\n\n**Allowed input:** public X posts (`x` namespace `search_posts_all`, recent premarket and market posts, cashtags) and X News stories (`search_news`, which are summaries of X posts).\n\n**Not allowed:** web news articles, Reddit, price charts or moving averages, the runner's own market view.\n\n**Playbook:**\n- Buy the tickers and themes X is most bullish on right now, weighting posts with real engagement and multiple independent accounts, up to 2 or 3 positions.\n- Hold back cash when X posts warn of a fade or a risk-off tape.\n- Sell when X sentiment on a holding turns clearly negative or the theme stops being discussed.\n## Rules every portfolio follows\n- Pretend money, real prices. $100 start. Never place a real order or touch a real brokerage.\n- Stocks and ETFs only. No leveraged or inverse ETFs, no crypto or crypto-linked funds, no margin, shorts, or options.\n- Cash account, T+1 settlement on bank business days (sale proceeds settle at 9:30 AM ET the next bank and market day). Buying with unsettled proceeds is allowed, but a position bought with unsettled money cannot be sold until that money settles (no good-faith violations). The script enforces this.\n- At most 3 trades per portfolio per day; prefer 0 to 2 per run. Fresh quotes only (bar no older than 20 minutes, pre, regular, or post session). Skip weekends and market holidays.\n- Every decision, including a hold, is logged with the reason and the evidence the portfolio was allowed to see.\n- The runner must not use any input outside this portfolio's allowed source when deciding. Prices are always allowed for sizing and marking, but only the trend and pattern portfolios may use price history as a signal.\n",
       "start_time": "2026-11-18T08:12:35-05:00",
       "starting_cash": 100.0,
-      "cash": 29.273547,
+      "cash": 68.727719,
       "settled_cash": 29.273547,
-      "unsettled": [],
-      "positions": [
+      "unsettled": [
         {
-          "symbol": "QQQ",
-          "shares": 0.05988248282042693,
-          "cost": 40.0,
-          "avg_price": 667.9749755859375
-        },
+          "amount": 39.454172,
+          "source": "QQQ sale 2026-12-04T11:51:46-05:00",
+          "settles": "2026-12-07T09:30:00-05:00"
+        }
+      ],
+      "positions": [
         {
           "symbol": "CIBR",
           "shares": 0.2230151680668523,
@@ -1262,6 +1279,25 @@
             }
           ],
           "earliest_sell": "2026-12-03T11:52:54-05:00"
+        },
+        {
+          "id": "85b486350fd6a81c",
+          "time": "2026-12-04T11:51:46-05:00",
+          "symbol": "QQQ",
+          "price": 658.8599853515625,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:44-05:00",
+          "session": "regular",
+          "reason": "X turned risk-off on the Nasdaq and AI trade (OpenAI revenue-miss posts, 'is the AI trade losing momentum'); hold back cash and keep the cybersecurity theme (CIBR) that X is still bullish on.",
+          "evidence": [
+            "X search 2026-12-04 morning: StockKit morning report Nasdaq futures -2.3% on OpenAI revenue miss; multiple accounts on AI trade losing momentum; cybersecurity posts still bullish (CIBR, CRWD +25% week, 'sold the lock and bought the locksmith')"
+          ],
+          "side": "sell",
+          "shares": 0.05988248282042693,
+          "amount": 39.454172,
+          "cost_basis": 40.0,
+          "realized_pnl": -0.545828,
+          "proceeds_settle": "2026-12-07T09:30:00-05:00"
         }
       ],
       "decisions": [
@@ -1718,6 +1754,17 @@
           ],
           "source": "Public X posts and X News stories (Grok Bot x namespace: search_posts_all, search_news)",
           "trade_id": "a3049cc87e637c2a"
+        },
+        {
+          "id": "85b486350fd6a81c",
+          "time": "2026-12-04T11:51:46-05:00",
+          "action": "sell",
+          "reason": "X turned risk-off on the Nasdaq and AI trade (OpenAI revenue-miss posts, 'is the AI trade losing momentum'); hold back cash and keep the cybersecurity theme (CIBR) that X is still bullish on.",
+          "evidence": [
+            "X search 2026-12-04 morning: StockKit morning report Nasdaq futures -2.3% on OpenAI revenue miss; multiple accounts on AI trade losing momentum; cybersecurity posts still bullish (CIBR, CRWD +25% week, 'sold the lock and bought the locksmith')"
+          ],
+          "source": "Public X posts and X News stories (Grok Bot x namespace: search_posts_all, search_news)",
+          "trade_id": "85b486350fd6a81c"
         }
       ],
       "history": [
@@ -2030,19 +2077,26 @@
           "decisions": [
             "BUY CIBR $25.00: X News: cybersecurity stocks rise on demand hopes after Big Tech/NSA warnings on AI and quantum threats to encryption; put part of idle cash into the cybersecurity ETF, keeping the rest back since the same story flags a risk-off tape."
           ]
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 93.475712,
+          "decisions": [
+            "SELL QQQ $39.45: X turned risk-off on the Nasdaq and AI trade (OpenAI revenue-miss posts, 'is the AI trade losing momentum'); hold back cash and keep the cybersecurity theme (CIBR) that X is still bullish on."
+          ]
         }
       ],
       "stats": {
-        "current_value": 94.636696,
-        "return_pct": -5.363,
-        "trades": 8,
-        "closed_sells": 3,
+        "current_value": 93.475712,
+        "return_pct": -6.524,
+        "trades": 9,
+        "closed_sells": 4,
         "wins": 0,
         "win_rate": 0.0,
-        "realized_pnl": -5.726453,
-        "max_drawdown_pct": -5.874,
-        "snapshots": 45,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "realized_pnl": -6.272281,
+        "max_drawdown_pct": -6.58,
+        "snapshots": 46,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -2055,15 +2109,27 @@
       "rules_md": "# News only\n\n**Allowed input:** published financial news found by web search or news sites (CNBC, Reuters, Investing.com, StockAnalysis, MarketWatch, company press releases): earnings results, guidance, deals, analyst actions, economic data.\n\n**Not allowed:** X posts or X News, Reddit, price charts or moving averages beyond the price needed to size a trade.\n\n**Playbook:**\n- Buy companies with clear positive fundamental news today (beat-and-raise earnings, raised guidance, big buybacks, deals), up to 2 or 3 positions.\n- Avoid names whose news is mixed (beat with weaker margins or cut guidance).\n- Sell when the news turns negative (downgrade, guidance cut, probe) or the catalyst has passed and newer catalysts look better.\n## Rules every portfolio follows\n- Pretend money, real prices. $100 start. Never place a real order or touch a real brokerage.\n- Stocks and ETFs only. No leveraged or inverse ETFs, no crypto or crypto-linked funds, no margin, shorts, or options.\n- Cash account, T+1 settlement on bank business days (sale proceeds settle at 9:30 AM ET the next bank and market day). Buying with unsettled proceeds is allowed, but a position bought with unsettled money cannot be sold until that money settles (no good-faith violations). The script enforces this.\n- At most 3 trades per portfolio per day; prefer 0 to 2 per run. Fresh quotes only (bar no older than 20 minutes, pre, regular, or post session). Skip weekends and market holidays.\n- Every decision, including a hold, is logged with the reason and the evidence the portfolio was allowed to see.\n- The runner must not use any input outside this portfolio's allowed source when deciding. Prices are always allowed for sizing and marking, but only the trend and pattern portfolios may use price history as a signal.\n",
       "start_time": "2026-11-18T08:12:35-05:00",
       "starting_cash": 100.0,
-      "cash": 63.337952,
-      "settled_cash": 63.337952,
-      "unsettled": [],
+      "cash": 39.822888,
+      "settled_cash": 0.337952,
+      "unsettled": [
+        {
+          "amount": 39.484936,
+          "source": "TGT sale 2026-12-04T11:51:46-05:00",
+          "settles": "2026-12-07T09:30:00-05:00"
+        }
+      ],
       "positions": [
         {
-          "symbol": "TGT",
-          "shares": 0.2215330084182543,
+          "symbol": "DOCU",
+          "shares": 0.3923766950385498,
           "cost": 35.0,
-          "avg_price": 157.99
+          "avg_price": 89.19999694824219
+        },
+        {
+          "symbol": "ULTA",
+          "shares": 0.04152085029986295,
+          "cost": 28.0,
+          "avg_price": 674.3599853515625
         }
       ],
       "trades": [
@@ -2140,6 +2206,71 @@
           "cost_basis": 40.0,
           "realized_pnl": -1.662048,
           "proceeds_settle": "2026-11-19T09:30:00-05:00"
+        },
+        {
+          "id": "232e59b7c1a0cd46",
+          "time": "2026-12-04T11:51:46-05:00",
+          "symbol": "TGT",
+          "price": 178.23500061035156,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:37-05:00",
+          "session": "regular",
+          "reason": "News turned negative: Zacks cut TGT to Hold and Roth/MKM downgraded it to Sell on FY27 earnings risk this week.",
+          "evidence": [
+            "MarketBeat 2026-12-04 Zacks downgrade; Investing.com Roth/MKM downgrade to Sell"
+          ],
+          "side": "sell",
+          "shares": 0.2215330084182543,
+          "amount": 39.484936,
+          "cost_basis": 35.0,
+          "realized_pnl": 4.484936,
+          "proceeds_settle": "2026-12-07T09:30:00-05:00"
+        },
+        {
+          "id": "1525b2b0a45ef0cb",
+          "time": "2026-12-04T11:51:46-05:00",
+          "symbol": "DOCU",
+          "price": 89.19999694824219,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:44-05:00",
+          "session": "regular",
+          "reason": "Clean beat-and-raise: Docusign beat Q3 FY27 and raised full-year revenue and ARR guidance; stock up about 17%.",
+          "evidence": [
+            "Docusign IR press release Q3 FY2027 results, raised FY27 guidance; IBD 2026-12-04 10:37 AM"
+          ],
+          "side": "buy",
+          "shares": 0.3923766950385498,
+          "amount": 35.0,
+          "funding": [
+            {
+              "amount": 35.0,
+              "settled": true
+            }
+          ],
+          "earliest_sell": "2026-12-04T11:51:46-05:00"
+        },
+        {
+          "id": "8ede363cacf3d367",
+          "time": "2026-12-04T11:51:47-05:00",
+          "symbol": "ULTA",
+          "price": 674.3599853515625,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:39-05:00",
+          "session": "regular",
+          "reason": "Ulta Beauty posted strong sales and raised guidance; up about 7% today.",
+          "evidence": [
+            "IBD stock market today 2026-12-04; Investing.com after-hours movers S, DOCU, PATH, VEEV, GWRE, IOT, ULTA"
+          ],
+          "side": "buy",
+          "shares": 0.04152085029986295,
+          "amount": 28.0,
+          "funding": [
+            {
+              "amount": 28.0,
+              "settled": true
+            }
+          ],
+          "earliest_sell": "2026-12-04T11:51:47-05:00"
         }
       ],
       "decisions": [
@@ -2588,6 +2719,39 @@
             "Yahoo Finance live/AP/Reuters 2026-12-03 ~11:33 ET: Dow -0.3%, S&P flat, Nasdaq +0.4%; Bitcoin down as much as 13% after NSA encryption warning; PANW and NET surge; Nvidia modestly lower during Huang testimony"
           ],
           "source": "Published financial news headlines and articles (web search: CNBC, Investing.com, StockAnalysis, Reuters, etc.)"
+        },
+        {
+          "id": "232e59b7c1a0cd46",
+          "time": "2026-12-04T11:51:46-05:00",
+          "action": "sell",
+          "reason": "News turned negative: Zacks cut TGT to Hold and Roth/MKM downgraded it to Sell on FY27 earnings risk this week.",
+          "evidence": [
+            "MarketBeat 2026-12-04 Zacks downgrade; Investing.com Roth/MKM downgrade to Sell"
+          ],
+          "source": "Published financial news headlines and articles (web search: CNBC, Investing.com, StockAnalysis, Reuters, etc.)",
+          "trade_id": "232e59b7c1a0cd46"
+        },
+        {
+          "id": "1525b2b0a45ef0cb",
+          "time": "2026-12-04T11:51:46-05:00",
+          "action": "buy",
+          "reason": "Clean beat-and-raise: Docusign beat Q3 FY27 and raised full-year revenue and ARR guidance; stock up about 17%.",
+          "evidence": [
+            "Docusign IR press release Q3 FY2027 results, raised FY27 guidance; IBD 2026-12-04 10:37 AM"
+          ],
+          "source": "Published financial news headlines and articles (web search: CNBC, Investing.com, StockAnalysis, Reuters, etc.)",
+          "trade_id": "1525b2b0a45ef0cb"
+        },
+        {
+          "id": "8ede363cacf3d367",
+          "time": "2026-12-04T11:51:47-05:00",
+          "action": "buy",
+          "reason": "Ulta Beauty posted strong sales and raised guidance; up about 7% today.",
+          "evidence": [
+            "IBD stock market today 2026-12-04; Investing.com after-hours movers S, DOCU, PATH, VEEV, GWRE, IOT, ULTA"
+          ],
+          "source": "Published financial news headlines and articles (web search: CNBC, Investing.com, StockAnalysis, Reuters, etc.)",
+          "trade_id": "8ede363cacf3d367"
         }
       ],
       "history": [
@@ -2900,19 +3064,28 @@
           "decisions": [
             "HOLD: TGT plus cash; today's headlines are an NSA encryption warning (crypto down, cybersecurity up) and Huang's Senate hearing, a sector move rather than a company beat-and-raise, so nothing fits this line's buy rule."
           ]
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 102.801299,
+          "decisions": [
+            "SELL TGT $39.48: News turned negative: Zacks cut TGT to Hold and Roth/MKM downgraded it to Sell on FY27 earnings risk this week.",
+            "BUY DOCU $35.00: Clean beat-and-raise: Docusign beat Q3 FY27 and raised full-year revenue and ARR guidance; stock up about 17%.",
+            "BUY ULTA $28.00: Ulta Beauty posted strong sales and raised guidance; up about 7% today."
+          ]
         }
       ],
       "stats": {
-        "current_value": 102.601355,
-        "return_pct": 2.601,
-        "trades": 3,
-        "closed_sells": 1,
-        "wins": 0,
-        "win_rate": 0.0,
-        "realized_pnl": -1.662048,
+        "current_value": 102.801299,
+        "return_pct": 2.801,
+        "trades": 6,
+        "closed_sells": 2,
+        "wins": 1,
+        "win_rate": 50.0,
+        "realized_pnl": 2.822888,
         "max_drawdown_pct": -1.624,
-        "snapshots": 45,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 46,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -3437,6 +3610,16 @@
             "tools/daily_stats.py 2026-12-03 ~11:53 ET r63: XLP +7.0%, XLV +4.7%, XLU +3.3%, XLI -1.0%, XLE -2.1%, XLF -3.5%, SPY -4.4%; SPY 739.25 vs sma200 734.43"
           ],
           "source": "Mechanical moving-average and momentum rules on daily closes (Yahoo Finance), including S&P 500 vs its 200-day average"
+        },
+        {
+          "id": "03b34e5d1352d365",
+          "time": "2026-12-04T11:51:47-05:00",
+          "action": "hold",
+          "reason": "Eligible (close and 50-day above 200-day): XLP r63 9.72, XLV 8.30, XLY 4.86, DIA, XLF, XLE. Top 2 are still XLP and XLV (held). SPY 731.47 is below its 200-day 734.67, so regime stays 30/30/40 cash. No target change.",
+          "evidence": [
+            "tools/daily_stats.py 2026-12-04 11:51 ET"
+          ],
+          "source": "Mechanical moving-average and momentum rules on daily closes (Yahoo Finance), including S&P 500 vs its 200-day average"
         }
       ],
       "history": [
@@ -3749,19 +3932,26 @@
           "decisions": [
             "HOLD: Top 2 eligible by 3-month return are still XLP and XLV (held). SPY is only 0.66% above its 200-day, under the 1% bar, so the 30/30/40-cash setup stays."
           ]
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 100.889753,
+          "decisions": [
+            "HOLD: Eligible (close and 50-day above 200-day): XLP r63 9.72, XLV 8.30, XLY 4.86, DIA, XLF, XLE. Top 2 are still XLP and XLV (held). SPY 731.47 is below its 200-day 734.67, so regime stays 30/30/40 cash. No target change."
+          ]
         }
       ],
       "stats": {
-        "current_value": 99.664108,
-        "return_pct": -0.336,
+        "current_value": 100.889753,
+        "return_pct": 0.89,
         "trades": 2,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -1.705,
-        "snapshots": 45,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 46,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -3774,8 +3964,8 @@
       "rules_md": "# Pattern matching only\n\n**Allowed input:** price and volume history only (daily and intraday bars from Yahoo Finance, the same `tools/daily_stats.py` numbers, and charts). The runner reads the charts the way a trader eyeballs patterns: breakouts to new highs, relative strength against the market, support bounces, failed breakdowns, parabolic spikes to avoid.\n\n**Not allowed:** news, X, Reddit, earnings dates, analyst views. No fixed formula (that is the trend portfolio's job). This isolates Scorpy's pattern recognition, which is how the main game started.\n\n**Playbook:**\n- Up to 2 or 3 positions from liquid large caps and ETFs.\n- Favor clean uptrends and stocks holding near highs while the market falls; avoid parabolic spikes and falling knives.\n- Exit when the pattern breaks (loses support, closes back under a breakout level) or about 7% off the high since buying.\n## Rules every portfolio follows\n- Pretend money, real prices. $100 start. Never place a real order or touch a real brokerage.\n- Stocks and ETFs only. No leveraged or inverse ETFs, no crypto or crypto-linked funds, no margin, shorts, or options.\n- Cash account, T+1 settlement on bank business days (sale proceeds settle at 9:30 AM ET the next bank and market day). Buying with unsettled proceeds is allowed, but a position bought with unsettled money cannot be sold until that money settles (no good-faith violations). The script enforces this.\n- At most 3 trades per portfolio per day; prefer 0 to 2 per run. Fresh quotes only (bar no older than 20 minutes, pre, regular, or post session). Skip weekends and market holidays.\n- Every decision, including a hold, is logged with the reason and the evidence the portfolio was allowed to see.\n- The runner must not use any input outside this portfolio's allowed source when deciding. Prices are always allowed for sizing and marking, but only the trend and pattern portfolios may use price history as a signal.\n",
       "start_time": "2026-11-18T08:12:35-05:00",
       "starting_cash": 100.0,
-      "cash": 30.0,
-      "settled_cash": 30.0,
+      "cash": 5.0,
+      "settled_cash": 5.0,
       "unsettled": [],
       "positions": [
         {
@@ -3789,6 +3979,12 @@
           "shares": 0.08546278095889241,
           "cost": 30.0,
           "avg_price": 351.03
+        },
+        {
+          "symbol": "XLP",
+          "shares": 0.26955630233049227,
+          "cost": 25.0,
+          "avg_price": 92.74500274658202
         }
       ],
       "trades": [
@@ -3843,6 +4039,29 @@
             }
           ],
           "earliest_sell": "2026-11-18T08:13:42-05:00"
+        },
+        {
+          "id": "6d345a2c4989ba66",
+          "time": "2026-12-04T11:51:48-05:00",
+          "symbol": "XLP",
+          "price": 92.74500274658203,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:38-05:00",
+          "session": "regular",
+          "reason": "Relative strength while the market falls: XLP printing a new 52-week high (92.81) in a clean uptrend above its 20/50/200-day while SPY and QQQ drop; COST still holding near its high, AAPL kept but watched (3% off high, under 20-day).",
+          "evidence": [
+            "tools/daily_stats.py 2026-12-04: XLP hi52 92.81 = live, sma20 91.38; COST 1110 vs hi 1113.7; AAPL 347.8 vs hi 358.5, sma20 351.3; SPY -1.0%, QQQ -2.0% today"
+          ],
+          "side": "buy",
+          "shares": 0.26955630233049227,
+          "amount": 25.0,
+          "funding": [
+            {
+              "amount": 25.0,
+              "settled": true
+            }
+          ],
+          "earliest_sell": "2026-12-04T11:51:48-05:00"
         }
       ],
       "decisions": [
@@ -4290,6 +4509,17 @@
             "daily_stats 2026-12-03: COST 1096.39 (sma20 1088.6, hi52 1113.7, r63 +18.5%); AAPL 345.01 (sma20 351.0, sma50 344.5, last5 +0.8/-1.3/-0.8/-0.1/-1.7%)"
           ],
           "source": "Scorpy's own reading of price and volume history (charts) with no news, no chatter, and no fixed formula"
+        },
+        {
+          "id": "6d345a2c4989ba66",
+          "time": "2026-12-04T11:51:48-05:00",
+          "action": "buy",
+          "reason": "Relative strength while the market falls: XLP printing a new 52-week high (92.81) in a clean uptrend above its 20/50/200-day while SPY and QQQ drop; COST still holding near its high, AAPL kept but watched (3% off high, under 20-day).",
+          "evidence": [
+            "tools/daily_stats.py 2026-12-04: XLP hi52 92.81 = live, sma20 91.38; COST 1110 vs hi 1113.7; AAPL 347.8 vs hi 358.5, sma20 351.3; SPY -1.0%, QQQ -2.0% today"
+          ],
+          "source": "Scorpy's own reading of price and volume history (charts) with no news, no chatter, and no fixed formula",
+          "trade_id": "6d345a2c4989ba66"
         }
       ],
       "history": [
@@ -4602,19 +4832,26 @@
           "decisions": [
             "HOLD: COST holding near its high above the 20-day; AAPL has slipped under its 20-day after five soft days but is still above the 50-day and well short of a 7% drop from its high since buying, so no break yet."
           ]
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 99.923611,
+          "decisions": [
+            "BUY XLP $25.00: Relative strength while the market falls: XLP printing a new 52-week high (92.81) in a clean uptrend above its 20/50/200-day while SPY and QQQ drop; COST still holding near its high, AAPL kept but watched (3% off high, under 20-day)."
+          ]
         }
       ],
       "stats": {
-        "current_value": 99.210893,
-        "return_pct": -0.789,
-        "trades": 2,
+        "current_value": 99.923611,
+        "return_pct": -0.076,
+        "trades": 3,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -1.635,
-        "snapshots": 45,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 46,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -4627,9 +4864,20 @@
       "rules_md": "# Research desk\n\n**Allowed input:** the same Reddit (ApeWisdom), X, news, trend, and pattern evidence the other experiment lines already gather, plus SEC EDGAR recent filings (`data.sec.gov` submissions) and the earnings/macro calendar (Yahoo earnings dates and the Fed FOMC calendar) when those are reachable without keys. Prices are used for sizing, marking, trend, and pattern stats. The thesis and Bear check are written from a fixed scoring rule, not a model.\n\n**Not allowed:** crypto, margin, shorts, options, leveraged or inverse ETFs, paid APIs, secrets, or any backfilled history from before this line opened.\n\n**Universe (from Nov 20, 2026):** chips NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH; large caps AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD; broad and sector ETFs SPY, QQQ, XLP, XLV, XLE, XLF. Nov 18 to 20 the line could only buy the eight chip names. During the Nov 2026 chip selloff every one of them failed the trend veto, so the desk sat in cash with no chance to find a passing name elsewhere. Same playbook, same scoring and trend veto; only the list is wider. Not backfilled; applies from the next live run after the change. Chips measure relative strength against SMH, everything else against SPY. ETFs skip EDGAR filings and earnings dates (fund trusts have neither).\n\n**Nov 20, 2026 input fixes:** the desk had been reading a Nov 18 `x_news_*` file as its X evidence (name sorting put it after the hourly `x_<date>` files), and Nov 19 ApeWisdom data because newer hourly Reddit files were saved as `.txt` tables. Hourly files are now picked by the timestamp in their name, both Reddit formats are read, and anything older than 6 hours is logged as stale and not used (stale Reddit and price stats are refetched live; stale X or news is left out). Yahoo earnings dates now use Yahoo's keyless cookie plus crumb flow (the old URL started returning 401) and are cached once per day.\n\n**Playbook:**\n- Start with $100 cash on Nov 18, 2026. Do not backfill earlier hours. The first buy-or-hold decision is at the next live hourly run (weekdays 10 AM to 3 PM ET).\n- For each name, write a short bull thesis from the evidence, then a skeptic (\"Bear\") check. If the Bear check fails, do not buy that name. If fewer than two names pass, hold cash (and sell holdings that no longer pass, when sellable).\n- Target 2 to 3 positions at about 30-40% each (38% each for two names, 32% each for three). At most 3 trades a day. Do not trim a name that is still a target.\n- Save every thesis and Bear check under `evidence/research_desk/` so the reasoning can be audited later.\n- If a source fails, log the failure and continue. Never crash the hourly run, invent a price, or place a real order.\n\nThe hourly command `python3 run_experiments.py run` (and the noon `run --publish`) already runs this playbook during the live window; no routine change is required.\n## Rules every portfolio follows\n- Pretend money, real prices. $100 start. Never place a real order or touch a real brokerage.\n- Stocks and ETFs only. No leveraged or inverse ETFs, no crypto or crypto-linked funds, no margin, shorts, or options.\n- Cash account, T+1 settlement on bank business days (sale proceeds settle at 9:30 AM ET the next bank and market day). Buying with unsettled proceeds is allowed, but a position bought with unsettled money cannot be sold until that money settles (no good-faith violations). The script enforces this.\n- At most 3 trades per portfolio per day; prefer 0 to 2 per run. Fresh quotes only (bar no older than 20 minutes, pre, regular, or post session). Skip weekends and market holidays.\n- Every decision, including a hold, is logged with the reason and the evidence the portfolio was allowed to see.\n- The runner must not use any input outside this portfolio's allowed source when deciding. Prices are always allowed for sizing and marking, but only the trend and pattern portfolios may use price history as a signal.\n",
       "start_time": "2026-11-18T17:25:39-05:00",
       "starting_cash": 100.0,
-      "cash": 4.001814,
-      "settled_cash": 4.001814,
-      "unsettled": [],
+      "cash": 36.496672,
+      "settled_cash": 0.0,
+      "unsettled": [
+        {
+          "amount": 3.970674,
+          "source": "COST sale 2026-12-04T11:51:52-05:00",
+          "settles": "2026-12-07T09:30:00-05:00"
+        },
+        {
+          "amount": 32.525998,
+          "source": "PG sale 2026-12-04T11:51:52-05:00",
+          "settles": "2026-12-07T09:30:00-05:00"
+        }
+      ],
       "positions": [
         {
           "symbol": "BRK-B",
@@ -4638,16 +4886,10 @@
           "avg_price": 570.97998046875
         },
         {
-          "symbol": "COST",
-          "shares": 0.029303628677096617,
-          "cost": 32.12,
-          "avg_price": 1096.1099853515625
-        },
-        {
-          "symbol": "PG",
-          "shares": 0.18454466783576193,
-          "cost": 32.12,
-          "avg_price": 174.0500030517578
+          "symbol": "AAPL",
+          "shares": 0.09359498163335671,
+          "cost": 32.54,
+          "avg_price": 347.668212890625
         }
       ],
       "trades": [
@@ -5226,6 +5468,102 @@
             }
           ],
           "earliest_sell": "2026-12-03T11:53:00-05:00"
+        },
+        {
+          "id": "rd-2026-12-04T11-sell-COST",
+          "time": "2026-12-04T11:51:52-05:00",
+          "symbol": "COST",
+          "price": 1109.3800048828125,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:42-05:00",
+          "session": "regular",
+          "reason": "Sell COST: ",
+          "evidence": [
+            "Targets: AAPL, META, BRK-B at ~32% each. Sell COST; Sell PG; Buy AAPL (~32%)",
+            {
+              "file": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md"
+            },
+            "reddit/apewisdom: live fetch 11:51 ET (saved apewisdom_live_2026-12-04_1151.json)",
+            "yahoo daily stats (30 live): NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH, AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "EDGAR and earnings skipped for ETFs (fund trusts have no company filings or earnings): SMH, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "SEC company ticker map",
+            "EDGAR submissions (23/23): NVDA (CIK 0001045810), AMD (CIK 0000002488), AMAT (CIK 0000006951), TSM (CIK 0001046179), ASML (CIK 0000937966), AVGO (CIK 0001730168), MU (CIK 0000723125), AAPL (CIK 0000320193), MSFT (CIK 0000789019), GOOGL (CIK 0001652044), AMZN (CIK 0001018724), META (CIK 0001326801), BRK-B (CIK 0001067983), JPM (CIK 0000019617), V (CIK 0001403161), UNH (CIK 0000731766), LLY (CIK 0000059478), XOM (CIK 0002115436), COST (CIK 0000909832), WMT (CIK 0000104169), PG (CIK 0000080424), KO (CIK 0000021344), HD (CIK 0000354950)",
+            "Yahoo earnings calendar (23/23 stocks dated; 23 fetched now, rest from earnings_2026-12-04.json): NVDA 2027-02-24, AMD 2027-02-02, AMAT 2027-02-11, TSM 2027-01-14, ASML 2027-01-27, AVGO 2026-12-09, MU 2026-12-17, AAPL 2027-01-28, MSFT 2027-01-27, GOOGL 2027-02-03, AMZN 2027-02-04, META 2027-01-27, BRK-B 2027-03-01, JPM 2027-01-14, V 2027-01-26, UNH 2027-01-12, LLY 2027-02-03, XOM 2027-01-29, COST 2026-12-10, WMT 2027-02-18, PG 2027-01-22, KO 2027-02-09, HD 2027-02-23",
+            "FOMC calendar: 2026-01-28, 2026-03-18, 2026-04-29, 2026-06-17, 2026-07-29, 2026-09-16, 2026-10-28, 2026-12-09"
+          ],
+          "side": "sell",
+          "shares": 0.029303628677096617,
+          "amount": 32.50886,
+          "cost_basis": 32.12,
+          "realized_pnl": 0.38886,
+          "proceeds_settle": "2026-12-07T09:30:00-05:00"
+        },
+        {
+          "id": "rd-2026-12-04T11-sell-PG",
+          "time": "2026-12-04T11:51:52-05:00",
+          "symbol": "PG",
+          "price": 176.25,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:44-05:00",
+          "session": "regular",
+          "reason": "Sell PG: ",
+          "evidence": [
+            "Targets: AAPL, META, BRK-B at ~32% each. Sell COST; Sell PG; Buy AAPL (~32%)",
+            {
+              "file": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md"
+            },
+            "reddit/apewisdom: live fetch 11:51 ET (saved apewisdom_live_2026-12-04_1151.json)",
+            "yahoo daily stats (30 live): NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH, AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "EDGAR and earnings skipped for ETFs (fund trusts have no company filings or earnings): SMH, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "SEC company ticker map",
+            "EDGAR submissions (23/23): NVDA (CIK 0001045810), AMD (CIK 0000002488), AMAT (CIK 0000006951), TSM (CIK 0001046179), ASML (CIK 0000937966), AVGO (CIK 0001730168), MU (CIK 0000723125), AAPL (CIK 0000320193), MSFT (CIK 0000789019), GOOGL (CIK 0001652044), AMZN (CIK 0001018724), META (CIK 0001326801), BRK-B (CIK 0001067983), JPM (CIK 0000019617), V (CIK 0001403161), UNH (CIK 0000731766), LLY (CIK 0000059478), XOM (CIK 0002115436), COST (CIK 0000909832), WMT (CIK 0000104169), PG (CIK 0000080424), KO (CIK 0000021344), HD (CIK 0000354950)",
+            "Yahoo earnings calendar (23/23 stocks dated; 23 fetched now, rest from earnings_2026-12-04.json): NVDA 2027-02-24, AMD 2027-02-02, AMAT 2027-02-11, TSM 2027-01-14, ASML 2027-01-27, AVGO 2026-12-09, MU 2026-12-17, AAPL 2027-01-28, MSFT 2027-01-27, GOOGL 2027-02-03, AMZN 2027-02-04, META 2027-01-27, BRK-B 2027-03-01, JPM 2027-01-14, V 2027-01-26, UNH 2027-01-12, LLY 2027-02-03, XOM 2027-01-29, COST 2026-12-10, WMT 2027-02-18, PG 2027-01-22, KO 2027-02-09, HD 2027-02-23",
+            "FOMC calendar: 2026-01-28, 2026-03-18, 2026-04-29, 2026-06-17, 2026-07-29, 2026-09-16, 2026-10-28, 2026-12-09"
+          ],
+          "side": "sell",
+          "shares": 0.18454466783576193,
+          "amount": 32.525998,
+          "cost_basis": 32.12,
+          "realized_pnl": 0.405998,
+          "proceeds_settle": "2026-12-07T09:30:00-05:00"
+        },
+        {
+          "id": "rd-2026-12-04T11-buy-AAPL",
+          "time": "2026-12-04T11:51:52-05:00",
+          "symbol": "AAPL",
+          "price": 347.668212890625,
+          "quote_source": "Yahoo Finance chart API 1m (regular), bar 2026-12-04 11:51 ET",
+          "quote_time": "2026-12-04T11:51:57-05:00",
+          "session": "regular",
+          "reason": "Buy AAPL (~32%): AAPL buy case: Reddit: in the top 20 (rank 18, 30 mentions); Trend: close 347.64 and 50-day above the 200-day (307.04); Trend: 3-month return 8.6%; Pattern: holding near the 52-week high (-3.0%); Pattern: 1-month return -0.5% ahead of SPY -4.6%. AAPL Bear check: no hard red flags in the available evidence. Verdict: PASS: bull points clear the skeptic margin and no veto fired.",
+          "evidence": [
+            "Targets: AAPL, META, BRK-B at ~32% each. Sell COST; Sell PG; Buy AAPL (~32%)",
+            {
+              "file": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md"
+            },
+            "reddit/apewisdom: live fetch 11:51 ET (saved apewisdom_live_2026-12-04_1151.json)",
+            "yahoo daily stats (30 live): NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH, AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "EDGAR and earnings skipped for ETFs (fund trusts have no company filings or earnings): SMH, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "SEC company ticker map",
+            "EDGAR submissions (23/23): NVDA (CIK 0001045810), AMD (CIK 0000002488), AMAT (CIK 0000006951), TSM (CIK 0001046179), ASML (CIK 0000937966), AVGO (CIK 0001730168), MU (CIK 0000723125), AAPL (CIK 0000320193), MSFT (CIK 0000789019), GOOGL (CIK 0001652044), AMZN (CIK 0001018724), META (CIK 0001326801), BRK-B (CIK 0001067983), JPM (CIK 0000019617), V (CIK 0001403161), UNH (CIK 0000731766), LLY (CIK 0000059478), XOM (CIK 0002115436), COST (CIK 0000909832), WMT (CIK 0000104169), PG (CIK 0000080424), KO (CIK 0000021344), HD (CIK 0000354950)",
+            "Yahoo earnings calendar (23/23 stocks dated; 23 fetched now, rest from earnings_2026-12-04.json): NVDA 2027-02-24, AMD 2027-02-02, AMAT 2027-02-11, TSM 2027-01-14, ASML 2027-01-27, AVGO 2026-12-09, MU 2026-12-17, AAPL 2027-01-28, MSFT 2027-01-27, GOOGL 2027-02-03, AMZN 2027-02-04, META 2027-01-27, BRK-B 2027-03-01, JPM 2027-01-14, V 2027-01-26, UNH 2027-01-12, LLY 2027-02-03, XOM 2027-01-29, COST 2026-12-10, WMT 2027-02-18, PG 2027-01-22, KO 2027-02-09, HD 2027-02-23",
+            "FOMC calendar: 2026-01-28, 2026-03-18, 2026-04-29, 2026-06-17, 2026-07-29, 2026-09-16, 2026-10-28, 2026-12-09"
+          ],
+          "side": "buy",
+          "shares": 0.09359498163335671,
+          "amount": 32.54,
+          "funding": [
+            {
+              "amount": 4.001814,
+              "settled": true
+            },
+            {
+              "amount": 28.538186,
+              "settled": false,
+              "settles": "2026-12-07T09:30:00-05:00"
+            }
+          ],
+          "earliest_sell": "2026-12-07T09:30:00-05:00"
         }
       ],
       "decisions": [
@@ -6318,6 +6656,78 @@
           "slot": "2026-12-03T11",
           "thesis_log": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-03_1153.md",
           "trade_id": "rd-2026-12-03T11-buy-PG"
+        },
+        {
+          "id": "rd-2026-12-04T11-sell-COST",
+          "time": "2026-12-04T11:51:52-05:00",
+          "action": "sell",
+          "reason": "Sell COST: ",
+          "evidence": [
+            "Targets: AAPL, META, BRK-B at ~32% each. Sell COST; Sell PG; Buy AAPL (~32%)",
+            {
+              "file": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md"
+            },
+            "reddit/apewisdom: live fetch 11:51 ET (saved apewisdom_live_2026-12-04_1151.json)",
+            "yahoo daily stats (30 live): NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH, AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "EDGAR and earnings skipped for ETFs (fund trusts have no company filings or earnings): SMH, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "SEC company ticker map",
+            "EDGAR submissions (23/23): NVDA (CIK 0001045810), AMD (CIK 0000002488), AMAT (CIK 0000006951), TSM (CIK 0001046179), ASML (CIK 0000937966), AVGO (CIK 0001730168), MU (CIK 0000723125), AAPL (CIK 0000320193), MSFT (CIK 0000789019), GOOGL (CIK 0001652044), AMZN (CIK 0001018724), META (CIK 0001326801), BRK-B (CIK 0001067983), JPM (CIK 0000019617), V (CIK 0001403161), UNH (CIK 0000731766), LLY (CIK 0000059478), XOM (CIK 0002115436), COST (CIK 0000909832), WMT (CIK 0000104169), PG (CIK 0000080424), KO (CIK 0000021344), HD (CIK 0000354950)",
+            "Yahoo earnings calendar (23/23 stocks dated; 23 fetched now, rest from earnings_2026-12-04.json): NVDA 2027-02-24, AMD 2027-02-02, AMAT 2027-02-11, TSM 2027-01-14, ASML 2027-01-27, AVGO 2026-12-09, MU 2026-12-17, AAPL 2027-01-28, MSFT 2027-01-27, GOOGL 2027-02-03, AMZN 2027-02-04, META 2027-01-27, BRK-B 2027-03-01, JPM 2027-01-14, V 2027-01-26, UNH 2027-01-12, LLY 2027-02-03, XOM 2027-01-29, COST 2026-12-10, WMT 2027-02-18, PG 2027-01-22, KO 2027-02-09, HD 2027-02-23",
+            "FOMC calendar: 2026-01-28, 2026-03-18, 2026-04-29, 2026-06-17, 2026-07-29, 2026-09-16, 2026-10-28, 2026-12-09"
+          ],
+          "source": "Combined Reddit, X, news, trend and pattern evidence, plus SEC EDGAR filings and the earnings/macro calendar when reachable without keys. Buys only after a written bull thesis and a passing Bear (skeptic) check.",
+          "by": "research_desk",
+          "slot": "2026-12-04T11",
+          "thesis_log": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md",
+          "trade_id": "rd-2026-12-04T11-sell-COST"
+        },
+        {
+          "id": "rd-2026-12-04T11-sell-PG",
+          "time": "2026-12-04T11:51:52-05:00",
+          "action": "sell",
+          "reason": "Sell PG: ",
+          "evidence": [
+            "Targets: AAPL, META, BRK-B at ~32% each. Sell COST; Sell PG; Buy AAPL (~32%)",
+            {
+              "file": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md"
+            },
+            "reddit/apewisdom: live fetch 11:51 ET (saved apewisdom_live_2026-12-04_1151.json)",
+            "yahoo daily stats (30 live): NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH, AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "EDGAR and earnings skipped for ETFs (fund trusts have no company filings or earnings): SMH, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "SEC company ticker map",
+            "EDGAR submissions (23/23): NVDA (CIK 0001045810), AMD (CIK 0000002488), AMAT (CIK 0000006951), TSM (CIK 0001046179), ASML (CIK 0000937966), AVGO (CIK 0001730168), MU (CIK 0000723125), AAPL (CIK 0000320193), MSFT (CIK 0000789019), GOOGL (CIK 0001652044), AMZN (CIK 0001018724), META (CIK 0001326801), BRK-B (CIK 0001067983), JPM (CIK 0000019617), V (CIK 0001403161), UNH (CIK 0000731766), LLY (CIK 0000059478), XOM (CIK 0002115436), COST (CIK 0000909832), WMT (CIK 0000104169), PG (CIK 0000080424), KO (CIK 0000021344), HD (CIK 0000354950)",
+            "Yahoo earnings calendar (23/23 stocks dated; 23 fetched now, rest from earnings_2026-12-04.json): NVDA 2027-02-24, AMD 2027-02-02, AMAT 2027-02-11, TSM 2027-01-14, ASML 2027-01-27, AVGO 2026-12-09, MU 2026-12-17, AAPL 2027-01-28, MSFT 2027-01-27, GOOGL 2027-02-03, AMZN 2027-02-04, META 2027-01-27, BRK-B 2027-03-01, JPM 2027-01-14, V 2027-01-26, UNH 2027-01-12, LLY 2027-02-03, XOM 2027-01-29, COST 2026-12-10, WMT 2027-02-18, PG 2027-01-22, KO 2027-02-09, HD 2027-02-23",
+            "FOMC calendar: 2026-01-28, 2026-03-18, 2026-04-29, 2026-06-17, 2026-07-29, 2026-09-16, 2026-10-28, 2026-12-09"
+          ],
+          "source": "Combined Reddit, X, news, trend and pattern evidence, plus SEC EDGAR filings and the earnings/macro calendar when reachable without keys. Buys only after a written bull thesis and a passing Bear (skeptic) check.",
+          "by": "research_desk",
+          "slot": "2026-12-04T11",
+          "thesis_log": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md",
+          "trade_id": "rd-2026-12-04T11-sell-PG"
+        },
+        {
+          "id": "rd-2026-12-04T11-buy-AAPL",
+          "time": "2026-12-04T11:51:52-05:00",
+          "action": "buy",
+          "reason": "Buy AAPL (~32%): AAPL buy case: Reddit: in the top 20 (rank 18, 30 mentions); Trend: close 347.64 and 50-day above the 200-day (307.04); Trend: 3-month return 8.6%; Pattern: holding near the 52-week high (-3.0%); Pattern: 1-month return -0.5% ahead of SPY -4.6%. AAPL Bear check: no hard red flags in the available evidence. Verdict: PASS: bull points clear the skeptic margin and no veto fired.",
+          "evidence": [
+            "Targets: AAPL, META, BRK-B at ~32% each. Sell COST; Sell PG; Buy AAPL (~32%)",
+            {
+              "file": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md"
+            },
+            "reddit/apewisdom: live fetch 11:51 ET (saved apewisdom_live_2026-12-04_1151.json)",
+            "yahoo daily stats (30 live): NVDA, AMD, AMAT, TSM, ASML, AVGO, MU, SMH, AAPL, MSFT, GOOGL, AMZN, META, BRK-B, JPM, V, UNH, LLY, XOM, COST, WMT, PG, KO, HD, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "EDGAR and earnings skipped for ETFs (fund trusts have no company filings or earnings): SMH, SPY, QQQ, XLP, XLV, XLE, XLF",
+            "SEC company ticker map",
+            "EDGAR submissions (23/23): NVDA (CIK 0001045810), AMD (CIK 0000002488), AMAT (CIK 0000006951), TSM (CIK 0001046179), ASML (CIK 0000937966), AVGO (CIK 0001730168), MU (CIK 0000723125), AAPL (CIK 0000320193), MSFT (CIK 0000789019), GOOGL (CIK 0001652044), AMZN (CIK 0001018724), META (CIK 0001326801), BRK-B (CIK 0001067983), JPM (CIK 0000019617), V (CIK 0001403161), UNH (CIK 0000731766), LLY (CIK 0000059478), XOM (CIK 0002115436), COST (CIK 0000909832), WMT (CIK 0000104169), PG (CIK 0000080424), KO (CIK 0000021344), HD (CIK 0000354950)",
+            "Yahoo earnings calendar (23/23 stocks dated; 23 fetched now, rest from earnings_2026-12-04.json): NVDA 2027-02-24, AMD 2027-02-02, AMAT 2027-02-11, TSM 2027-01-14, ASML 2027-01-27, AVGO 2026-12-09, MU 2026-12-17, AAPL 2027-01-28, MSFT 2027-01-27, GOOGL 2027-02-03, AMZN 2027-02-04, META 2027-01-27, BRK-B 2027-03-01, JPM 2027-01-14, V 2027-01-26, UNH 2027-01-12, LLY 2027-02-03, XOM 2027-01-29, COST 2026-12-10, WMT 2027-02-18, PG 2027-01-22, KO 2027-02-09, HD 2027-02-23",
+            "FOMC calendar: 2026-01-28, 2026-03-18, 2026-04-29, 2026-06-17, 2026-07-29, 2026-09-16, 2026-10-28, 2026-12-09"
+          ],
+          "source": "Combined Reddit, X, news, trend and pattern evidence, plus SEC EDGAR filings and the earnings/macro calendar when reachable without keys. Buys only after a written bull thesis and a passing Bear (skeptic) check.",
+          "by": "research_desk",
+          "slot": "2026-12-04T11",
+          "thesis_log": "/workspace/paper-trading/experiments/evidence/research_desk/2026-12-04_1151.md",
+          "trade_id": "rd-2026-12-04T11-buy-AAPL"
         }
       ],
       "history": [
@@ -6579,19 +6989,28 @@
             "BUY COST $32.12: Buy COST (~32%): COST buy case: Trend: close 1096.18 and 50-day above the 200-day (982.72); Trend: 3-month return 18.5%; Trend: 1-month return 7.5%; Pattern: holding near the 52-week high (-1.6%); Pattern: 1-month return 7.5% ahead of SPY -2.0%. COST Bear check: no hard red flags in the available evidence. Verdict: PASS: bull points clear the skeptic margin and no veto fired.",
             "BUY PG $32.12: Buy PG (~32%): PG buy case: Trend: close 174.07 and 50-day above the 200-day (150.80); Trend: 3-month return 18.5%; Trend: 1-month return 7.4%; Pattern: holding near the 52-week high (-0.1%); Pattern: 1-month return 7.4% ahead of SPY -2.0%. PG Bear check: no hard red flags in the available evidence. Verdict: PASS: bull points clear the skeptic margin and no veto fired."
           ]
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 101.694434,
+          "decisions": [
+            "SELL COST $32.51: Sell COST: ",
+            "SELL PG $32.53: Sell PG: ",
+            "BUY AAPL $32.54: Buy AAPL (~32%): AAPL buy case: Reddit: in the top 20 (rank 18, 30 mentions); Trend: close 347.64 and 50-day above the 200-day (307.04); Trend: 3-month return 8.6%; Pattern: holding near the 52-week high (-3.0%); Pattern: 1-month return -0.5% ahead of SPY -4.6%. AAPL Bear check: no hard red flags in the available evidence. Verdict: PASS: bull points clear the skeptic margin and no veto fired."
+          ]
         }
       ],
       "stats": {
-        "current_value": 100.361814,
-        "return_pct": 0.362,
-        "trades": 17,
-        "closed_sells": 7,
-        "wins": 4,
-        "win_rate": 57.1,
-        "realized_pnl": 0.361814,
+        "current_value": 101.694434,
+        "return_pct": 1.694,
+        "trades": 20,
+        "closed_sells": 9,
+        "wins": 6,
+        "win_rate": 66.7,
+        "realized_pnl": 1.156672,
         "max_drawdown_pct": -1.671,
-        "snapshots": 37,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 38,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -6877,19 +7296,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 100.678288,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 99.649794,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 100.678288,
-        "return_pct": 0.678,
+        "current_value": 99.649794,
+        "return_pct": -0.35,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -5.769,
-        "snapshots": 44,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 45,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -7175,19 +7599,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 112.093783,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 108.44305,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 112.093783,
-        "return_pct": 12.094,
+        "current_value": 108.44305,
+        "return_pct": 8.443,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -10.825,
-        "snapshots": 44,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 45,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -7473,19 +7902,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 97.919009,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 92.832535,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 97.919009,
-        "return_pct": -2.081,
+        "current_value": 92.832535,
+        "return_pct": -7.167,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -19.889,
-        "snapshots": 44,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 45,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -7771,19 +8205,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 102.960328,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 101.900415,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 102.960328,
-        "return_pct": 2.96,
+        "current_value": 101.900415,
+        "return_pct": 1.9,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -9.914,
-        "snapshots": 44,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 45,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -8069,19 +8508,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 102.175357,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 102.605252,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 102.175357,
-        "return_pct": 2.175,
+        "current_value": 102.605252,
+        "return_pct": 2.605,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -9.537,
-        "snapshots": 44,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 45,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -8367,19 +8811,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 94.59002,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 87.23984,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 94.59002,
-        "return_pct": -5.41,
+        "current_value": 87.23984,
+        "return_pct": -12.76,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -19.351,
-        "snapshots": 44,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 45,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     },
     {
@@ -8595,19 +9044,24 @@
           "time": "2026-12-03T11:53:00-05:00",
           "value": 137.898391,
           "decisions": []
+        },
+        {
+          "time": "2026-12-04T11:51:52-05:00",
+          "value": 135.236309,
+          "decisions": []
         }
       ],
       "stats": {
-        "current_value": 137.898391,
-        "return_pct": 37.898,
+        "current_value": 135.236309,
+        "return_pct": 35.236,
         "trades": 1,
         "closed_sells": 0,
         "wins": 0,
         "win_rate": null,
         "realized_pnl": 0.0,
         "max_drawdown_pct": -13.716,
-        "snapshots": 30,
-        "as_of": "2026-12-03T11:53:00-05:00"
+        "snapshots": 31,
+        "as_of": "2026-12-04T11:51:52-05:00"
       }
     }
   ],
@@ -9126,9 +9580,15 @@
           "value": 98.064596,
           "era": "Week 4 (Dec 1-8)",
           "note": "Trade: sold all MRNA ($32.02) and bought PANW with the proceeds; holding TSLA and PLTR"
+        },
+        {
+          "time": "2026-12-04T11:51:14-05:00",
+          "value": 95.594848,
+          "era": "Week 4 (Dec 1-8)",
+          "note": "Trade: sold all PLTR ($24.93) and bought FTNT with the proceeds; holding TSLA and PANW"
         }
       ],
-      "trades": 7,
+      "trades": 9,
       "note": "From the main game ledgers (hourly marks). Weekly reset to $100 each Tuesday noon ET."
     },
     {
@@ -9261,45 +9721,45 @@
     }
   ],
   "summary": {
-    "as_of": "2026-12-03T11:53:00-05:00",
-    "trading_days": 11,
+    "as_of": "2026-12-04T11:51:52-05:00",
+    "trading_days": 12,
     "lines": [
-      "Leader so far: News only at +2.60% ($102.60).",
-      "Trailing: X only at -5.36% ($94.64).",
-      "Beating the SPY buy-and-hold benchmark (+0.68%): 1 of 6 (News only).",
-      "Best win rate on closed sells: Research desk (4/7)."
+      "Leader so far: News only at +2.80% ($102.80).",
+      "Trailing: Reddit only at -10.21% ($89.79).",
+      "Beating the SPY buy-and-hold benchmark (-0.35%): 4 of 6 (News only, Trend rules only, Pattern matching only, Research desk).",
+      "Best win rate on closed sells: Research desk (6/9)."
     ],
-    "verdict": "Too early to reweight signals: 11 trading day(s) of data; the plan is to wait for at least 15.",
+    "verdict": "Too early to reweight signals: 12 trading day(s) of data; the plan is to wait for at least 15.",
     "ranking": [
       {
         "id": "news_only",
         "name": "News only",
-        "return_pct": 2.601
+        "return_pct": 2.801
       },
       {
         "id": "research_desk",
         "name": "Research desk",
-        "return_pct": 0.362
+        "return_pct": 1.694
       },
       {
         "id": "technical_trend_only",
         "name": "Trend rules only",
-        "return_pct": -0.336
+        "return_pct": 0.89
       },
       {
         "id": "pattern_matching_only",
         "name": "Pattern matching only",
-        "return_pct": -0.789
-      },
-      {
-        "id": "reddit_only",
-        "name": "Reddit only",
-        "return_pct": -3.634
+        "return_pct": -0.076
       },
       {
         "id": "x_only",
         "name": "X only",
-        "return_pct": -5.363
+        "return_pct": -6.524
+      },
+      {
+        "id": "reddit_only",
+        "name": "Reddit only",
+        "return_pct": -10.207
       }
     ]
   }
