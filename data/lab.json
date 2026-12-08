@@ -10207,6 +10207,13 @@
           "era": "Week 4 (Dec 1-8)",
           "note": "Mon noon check-in (as of 12:02 PM), Week 4, 3 trades this week, no trades today, 0 GFVs",
           "source": "Giles email 2026-12-07 12:16 PM ET (msg 21551264)"
+        },
+        {
+          "time": "2026-12-08T12:00:00-05:00",
+          "value": 97.11,
+          "era": "Week 4 (Dec 1-8)",
+          "note": "Tue final close of challenge (as of 12:00 PM), Week 4, 3 trades this week (24 rematch), 0 GFVs; Giles declared Team Nicole Week 4 winner vs Team Shea 89.65",
+          "source": "Giles email 2026-12-08 3:54 PM ET (msg 22381270)"
         }
       ],
       "trades": null,
